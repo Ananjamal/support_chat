@@ -12,7 +12,7 @@ Follow these steps to get the project running locally.
 
   * **Node.js** (version 16 or higher)
   * **npm** or **Yarn**
-  * **A Relational Database** (e.g., PostgreSQL, MySQL, SQLite)
+  * **A Relational Database** (MySQL)
 
 ### 1\. Clone the Repository
 
