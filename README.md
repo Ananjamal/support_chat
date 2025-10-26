@@ -17,7 +17,7 @@ Follow these steps to get the project running locally.
 ### 1\. Clone the Repository
 
 ```bash
-git clone [YOUR_GITHUB_REPO_URL]
+git clone https://github.com/Ananjamal/support_chat.git
 cd support-chat
 ```
 
